@@ -1,5 +1,134 @@
 [
   {
+    "objectID": "reference/parse_pdf_ebon.html",
+    "href": "reference/parse_pdf_ebon.html",
+    "title": "parse_pdf_ebon",
+    "section": "",
+    "text": "parse_pdf_ebon\nparse_pdf_ebon(pdf_path)\nParse receipt data from a PDF file.\nArgs: pdf_path (str): Path to the input PDF file.\nReturns: dict: The parsed receipt data.",
+    "crumbs": [
+      "API Reference",
+      "Core Functions",
+      "parse_pdf_ebon"
+    ]
+  },
+  {
+    "objectID": "reference/MarketAddress.html",
+    "href": "reference/MarketAddress.html",
+    "title": "MarketAddress",
+    "section": "",
+    "text": "MarketAddress(street, zip, city)\nRepresents a market address.\nAttributes: street (str): The street of the market. zip (str): The ZIP code of the market. city (str): The city where the market is located.\n\n\n\n\n\nName\nDescription\n\n\n\n\nto_dict\nConverts the MarketAddress instance to a dictionary.\n\n\n\n\n\nMarketAddress.to_dict()\nConverts the MarketAddress instance to a dictionary.\nReturns: dict: A dictionary representation of the MarketAddress instance.",
+    "crumbs": [
+      "API Reference",
+      "Data Classes",
+      "MarketAddress"
+    ]
+  },
+  {
+    "objectID": "reference/MarketAddress.html#methods",
+    "href": "reference/MarketAddress.html#methods",
+    "title": "MarketAddress",
+    "section": "",
+    "text": "Name\nDescription\n\n\n\n\nto_dict\nConverts the MarketAddress instance to a dictionary.\n\n\n\n\n\nMarketAddress.to_dict()\nConverts the MarketAddress instance to a dictionary.\nReturns: dict: A dictionary representation of the MarketAddress instance.",
+    "crumbs": [
+      "API Reference",
+      "Data Classes",
+      "MarketAddress"
+    ]
+  },
+  {
+    "objectID": "reference/PaybackDetails.html",
+    "href": "reference/PaybackDetails.html",
+    "title": "PaybackDetails",
+    "section": "",
+    "text": "PaybackDetails(\n    card,\n    points_before,\n    earned_points,\n    used_coupons,\n    used_rewe_credit,\n    new_rewe_credit,\n    payback_revenue,\n)\nRepresents payback-specific loyalty details for a receipt.\nAttributes: card (str): The payback card number. points_before (float): The points before the transaction. earned_points (int): The points earned in the transaction. used_coupons (List[PaybackCoupon]): The used payback coupons. used_rewe_credit (Optional[float]): The used REWE credit. new_rewe_credit (Optional[float]): The new REWE credit. payback_revenue (float): The payback revenue.\n\n\n\n\n\nName\nDescription\n\n\n\n\nbase_points\nCalculate the base points excluding coupon points.\n\n\ncoupon_points\nCalculate the total points from used coupons.\n\n\nqualified_revenue\nGet the qualified revenue for payback.\n\n\n\n\n\n\n\n\n\nName\nDescription\n\n\n\n\nto_dict\nConverts the PaybackDetails instance to a dictionary.\n\n\n\n\n\nPaybackDetails.to_dict()\nConverts the PaybackDetails instance to a dictionary.\nReturns: dict: A dictionary representation of the PaybackDetails instance.",
+    "crumbs": [
+      "API Reference",
+      "Data Classes",
+      "PaybackDetails"
+    ]
+  },
+  {
+    "objectID": "reference/PaybackDetails.html#attributes",
+    "href": "reference/PaybackDetails.html#attributes",
+    "title": "PaybackDetails",
+    "section": "",
+    "text": "Name\nDescription\n\n\n\n\nbase_points\nCalculate the base points excluding coupon points.\n\n\ncoupon_points\nCalculate the total points from used coupons.\n\n\nqualified_revenue\nGet the qualified revenue for payback.",
+    "crumbs": [
+      "API Reference",
+      "Data Classes",
+      "PaybackDetails"
+    ]
+  },
+  {
+    "objectID": "reference/PaybackDetails.html#methods",
+    "href": "reference/PaybackDetails.html#methods",
+    "title": "PaybackDetails",
+    "section": "",
+    "text": "Name\nDescription\n\n\n\n\nto_dict\nConverts the PaybackDetails instance to a dictionary.\n\n\n\n\n\nPaybackDetails.to_dict()\nConverts the PaybackDetails instance to a dictionary.\nReturns: dict: A dictionary representation of the PaybackDetails instance.",
+    "crumbs": [
+      "API Reference",
+      "Data Classes",
+      "PaybackDetails"
+    ]
+  },
+  {
+    "objectID": "reference/index.html",
+    "href": "reference/index.html",
+    "title": "Function reference",
+    "section": "",
+    "text": "Parse REWE eBons from PDF files or raw text.\n\n\n\nparse_ebon\nParse receipt data from a PDF data buffer.\n\n\nparse_pdf_ebon\nParse receipt data from a PDF file.\n\n\n\n\n\n\nObjects representing the structure of a parsed receipt.\n\n\n\nReceipt\nRepresents a receipt.\n\n\nReceiptItem\nRepresents an item in a receipt.\n\n\nLoyaltyData\nGeneric container describing which loyalty program is associated with the receipt.\n\n\nMarketAddress\nRepresents a market address.\n\n\nPayment\nRepresents a payment in a receipt.\n\n\nTaxDetails\nRepresents tax details for a receipt.\n\n\nPaybackDetails\nRepresents payback-specific loyalty details for a receipt.\n\n\nREWEBonusDetails\nHolds REWE Bonus loyalty data for a receipt.",
+    "crumbs": [
+      "API Reference",
+      "Function reference"
+    ]
+  },
+  {
+    "objectID": "reference/index.html#core-functions",
+    "href": "reference/index.html#core-functions",
+    "title": "Function reference",
+    "section": "",
+    "text": "Parse REWE eBons from PDF files or raw text.\n\n\n\nparse_ebon\nParse receipt data from a PDF data buffer.\n\n\nparse_pdf_ebon\nParse receipt data from a PDF file.",
+    "crumbs": [
+      "API Reference",
+      "Function reference"
+    ]
+  },
+  {
+    "objectID": "reference/index.html#data-classes",
+    "href": "reference/index.html#data-classes",
+    "title": "Function reference",
+    "section": "",
+    "text": "Objects representing the structure of a parsed receipt.\n\n\n\nReceipt\nRepresents a receipt.\n\n\nReceiptItem\nRepresents an item in a receipt.\n\n\nLoyaltyData\nGeneric container describing which loyalty program is associated with the receipt.\n\n\nMarketAddress\nRepresents a market address.\n\n\nPayment\nRepresents a payment in a receipt.\n\n\nTaxDetails\nRepresents tax details for a receipt.\n\n\nPaybackDetails\nRepresents payback-specific loyalty details for a receipt.\n\n\nREWEBonusDetails\nHolds REWE Bonus loyalty data for a receipt.",
+    "crumbs": [
+      "API Reference",
+      "Function reference"
+    ]
+  },
+  {
+    "objectID": "reference/REWEBonusDetails.html",
+    "href": "reference/REWEBonusDetails.html",
+    "title": "REWEBonusDetails",
+    "section": "",
+    "text": "REWEBonusDetails\nREWEBonusDetails(earned_credit, used_credit, new_total_credit, used_coupons)\nHolds REWE Bonus loyalty data for a receipt.",
+    "crumbs": [
+      "API Reference",
+      "Data Classes",
+      "REWEBonusDetails"
+    ]
+  },
+  {
+    "objectID": "reference/LoyaltyData.html",
+    "href": "reference/LoyaltyData.html",
+    "title": "LoyaltyData",
+    "section": "",
+    "text": "LoyaltyData\nLoyaltyData(program, details)\nGeneric container describing which loyalty program is associated with the receipt.",
+    "crumbs": [
+      "API Reference",
+      "Data Classes",
+      "LoyaltyData"
+    ]
+  },
+  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "rewe-ebon-parser: Home",
@@ -70,136 +199,39 @@
     "text": "Contributors\n\n\n\n\n\n\n\ntomek272💻 🐛\n\n\nbrain0100power🐛\n\n\nFelix Jung💻\n\n\n\n\n\n\n Add your contributions"
   },
   {
-    "objectID": "reference/parse_ebon.html",
-    "href": "reference/parse_ebon.html",
-    "title": "parse_ebon",
+    "objectID": "cli.html",
+    "href": "cli.html",
+    "title": "Command Line Reference",
     "section": "",
-    "text": "parse_ebon\nparse_ebon(data_buffer)\nParse receipt data from a PDF data buffer.\nArgs: data_buffer (bytes): The PDF data buffer.\nReturns: dict: The parsed receipt data.",
-    "crumbs": [
-      "API Reference",
-      "Core Functions",
-      "parse_ebon"
-    ]
+    "text": "The rewe-ebon-parser CLI is the primary way to turn REWE eBons into JSON or CSV. This page groups the important flags and workflows in one place so you do not have to dig into the API reference."
   },
   {
-    "objectID": "reference/LoyaltyData.html",
-    "href": "reference/LoyaltyData.html",
-    "title": "LoyaltyData",
-    "section": "",
-    "text": "LoyaltyData\nLoyaltyData(program, details)\nGeneric container describing which loyalty program is associated with the receipt.",
-    "crumbs": [
-      "API Reference",
-      "Data Classes",
-      "LoyaltyData"
-    ]
+    "objectID": "cli.html#basic-usage",
+    "href": "cli.html#basic-usage",
+    "title": "Command Line Reference",
+    "section": "Basic usage",
+    "text": "Basic usage\nrewe-ebon-parser [--file | --folder] &lt;input_path&gt; [output_path] [OPTIONS]\n\nWhen no mode flag is given the tool auto-detects whether input_path is a single file or a directory.\noutput_path is optional; defaults depend on the mode (JSON next to the PDF, rewe_json_out/, etc.).\nUse --help at any time to print the latest usage text."
   },
   {
-    "objectID": "reference/PaybackDetails.html",
-    "href": "reference/PaybackDetails.html",
-    "title": "PaybackDetails",
-    "section": "",
-    "text": "PaybackDetails(\n    card,\n    points_before,\n    earned_points,\n    used_coupons,\n    used_rewe_credit,\n    new_rewe_credit,\n    payback_revenue,\n)\nRepresents payback-specific loyalty details for a receipt.\nAttributes: card (str): The payback card number. points_before (float): The points before the transaction. earned_points (int): The points earned in the transaction. used_coupons (List[PaybackCoupon]): The used payback coupons. used_rewe_credit (Optional[float]): The used REWE credit. new_rewe_credit (Optional[float]): The new REWE credit. payback_revenue (float): The payback revenue.\n\n\n\n\n\nName\nDescription\n\n\n\n\nbase_points\nCalculate the base points excluding coupon points.\n\n\ncoupon_points\nCalculate the total points from used coupons.\n\n\nqualified_revenue\nGet the qualified revenue for payback.\n\n\n\n\n\n\n\n\n\nName\nDescription\n\n\n\n\nto_dict\nConverts the PaybackDetails instance to a dictionary.\n\n\n\n\n\nPaybackDetails.to_dict()\nConverts the PaybackDetails instance to a dictionary.\nReturns: dict: A dictionary representation of the PaybackDetails instance.",
-    "crumbs": [
-      "API Reference",
-      "Data Classes",
-      "PaybackDetails"
-    ]
+    "objectID": "cli.html#arguments",
+    "href": "cli.html#arguments",
+    "title": "Command Line Reference",
+    "section": "Arguments",
+    "text": "Arguments\nThe section below is automatically generated from the rewe-ebon-parser --help command to ensure it is always in sync with the latest version.\nusage: rewe-ebon-parser [-h] [--file] [--folder] [--nthreads NTHREADS]\n                        [--txt-dump] [--preserve-privacy] [--rawtext-file]\n                        [--rawtext-stdout] [--csv-table] [--version]\n                        [input_path] [output_path]\n\nParse REWE eBons from PDF to JSON or CSV table.\n\npositional arguments:\n  input_path           Path to input PDF file or folder containing PDF files.\n  output_path          Path to output JSON/CSV file or folder for JSON files.\n\noptions:\n  -h, --help           show this help message and exit\n  --file               Specify if the input and output paths are files.\n  --folder             Specify if the input and output paths are folders.\n  --nthreads NTHREADS  Number of concurrent threads to use for processing\n                       files. Defaults to maximum available CPU cores.\n  --txt-dump           Output raw text extracted from the PDF files to .txt\n                       files instead of JSON.\n  --preserve-privacy   Anonymize sensitive data in JSON or text dump outputs.\n  --rawtext-file       Output raw text extracted from the PDF files to .txt\n                       files.\n  --rawtext-stdout     Print raw text extracted from the PDF files to the\n                       console.\n  --csv-table          Output all items from all parsed receipts into a single\n                       CSV table.\n  --version            Show the version number and exit."
   },
   {
-    "objectID": "reference/PaybackDetails.html#attributes",
-    "href": "reference/PaybackDetails.html#attributes",
-    "title": "PaybackDetails",
-    "section": "",
-    "text": "Name\nDescription\n\n\n\n\nbase_points\nCalculate the base points excluding coupon points.\n\n\ncoupon_points\nCalculate the total points from used coupons.\n\n\nqualified_revenue\nGet the qualified revenue for payback.",
-    "crumbs": [
-      "API Reference",
-      "Data Classes",
-      "PaybackDetails"
-    ]
+    "objectID": "cli.html#common-workflows",
+    "href": "cli.html#common-workflows",
+    "title": "Command Line Reference",
+    "section": "Common workflows",
+    "text": "Common workflows\n\nConvert a single PDF to JSON or CSV\n# Auto-detect mode; writes JSON next to the input\nrewe-ebon-parser examples/eBons/1.pdf\n\n# Force CSV output for a single file\nrewe-ebon-parser --file examples/eBons/1.pdf --csv-table\n\n\nConvert a directory of PDFs\n# Auto-detect folder and store JSONs in rewe_json_out\nrewe-ebon-parser examples/eBons/\n\n# Write a consolidated CSV file\nrewe-ebon-parser --folder examples/eBons/ --csv-table examples/all-items.csv\n\n\nProduce privacy-safe text dumps\n# Single file\nrewe-ebon-parser --txt-dump --preserve-privacy examples/eBons/1.pdf\n\n# Folder\nrewe-ebon-parser --txt-dump --folder examples/eBons/ receipts_txt --preserve-privacy"
   },
   {
-    "objectID": "reference/PaybackDetails.html#methods",
-    "href": "reference/PaybackDetails.html#methods",
-    "title": "PaybackDetails",
-    "section": "",
-    "text": "Name\nDescription\n\n\n\n\nto_dict\nConverts the PaybackDetails instance to a dictionary.\n\n\n\n\n\nPaybackDetails.to_dict()\nConverts the PaybackDetails instance to a dictionary.\nReturns: dict: A dictionary representation of the PaybackDetails instance.",
-    "crumbs": [
-      "API Reference",
-      "Data Classes",
-      "PaybackDetails"
-    ]
-  },
-  {
-    "objectID": "reference/TaxDetails.html",
-    "href": "reference/TaxDetails.html",
-    "title": "TaxDetails",
-    "section": "",
-    "text": "TaxDetails(total, A=None, B=None, C=None)\nRepresents tax details for a receipt.\nAttributes: total (TaxDetailsEntry): The total tax details entry. A (Optional[TaxDetailsEntry]): The tax details entry for category A. B (Optional[TaxDetailsEntry]): The tax details entry for category B. C (Optional[TaxDetailsEntry]): The tax details entry for category C.\n\n\n\n\n\nName\nDescription\n\n\n\n\nto_dict\nConverts the TaxDetails instance to a dictionary.\n\n\n\n\n\nTaxDetails.to_dict()\nConverts the TaxDetails instance to a dictionary.\nReturns: dict: A dictionary representation of the TaxDetails instance.",
-    "crumbs": [
-      "API Reference",
-      "Data Classes",
-      "TaxDetails"
-    ]
-  },
-  {
-    "objectID": "reference/TaxDetails.html#methods",
-    "href": "reference/TaxDetails.html#methods",
-    "title": "TaxDetails",
-    "section": "",
-    "text": "Name\nDescription\n\n\n\n\nto_dict\nConverts the TaxDetails instance to a dictionary.\n\n\n\n\n\nTaxDetails.to_dict()\nConverts the TaxDetails instance to a dictionary.\nReturns: dict: A dictionary representation of the TaxDetails instance.",
-    "crumbs": [
-      "API Reference",
-      "Data Classes",
-      "TaxDetails"
-    ]
-  },
-  {
-    "objectID": "reference/MarketAddress.html",
-    "href": "reference/MarketAddress.html",
-    "title": "MarketAddress",
-    "section": "",
-    "text": "MarketAddress(street, zip, city)\nRepresents a market address.\nAttributes: street (str): The street of the market. zip (str): The ZIP code of the market. city (str): The city where the market is located.\n\n\n\n\n\nName\nDescription\n\n\n\n\nto_dict\nConverts the MarketAddress instance to a dictionary.\n\n\n\n\n\nMarketAddress.to_dict()\nConverts the MarketAddress instance to a dictionary.\nReturns: dict: A dictionary representation of the MarketAddress instance.",
-    "crumbs": [
-      "API Reference",
-      "Data Classes",
-      "MarketAddress"
-    ]
-  },
-  {
-    "objectID": "reference/MarketAddress.html#methods",
-    "href": "reference/MarketAddress.html#methods",
-    "title": "MarketAddress",
-    "section": "",
-    "text": "Name\nDescription\n\n\n\n\nto_dict\nConverts the MarketAddress instance to a dictionary.\n\n\n\n\n\nMarketAddress.to_dict()\nConverts the MarketAddress instance to a dictionary.\nReturns: dict: A dictionary representation of the MarketAddress instance.",
-    "crumbs": [
-      "API Reference",
-      "Data Classes",
-      "MarketAddress"
-    ]
-  },
-  {
-    "objectID": "reference/Receipt.html",
-    "href": "reference/Receipt.html",
-    "title": "Receipt",
-    "section": "",
-    "text": "Receipt(\n    date,\n    market,\n    market_address,\n    cashier,\n    checkout,\n    vatin,\n    items,\n    total,\n    given,\n    change,\n    payout,\n    loyalty,\n    tax_details,\n    donation=None,\n)\nRepresents a receipt.\nAttributes: date (datetime): The date of the receipt. market (str): The market of the receipt. market_address (Optional[MarketAddress]): The market address. cashier (str): The cashier of the receipt. checkout (str): The checkout number. vatin (str): The VAT identification number. items (List[ReceiptItem]): The items in the receipt. total (float): The total amount paid, including any optional donation. donation (Optional[float]): Optional ‘Stimmt so!’ donation, not part of items. given (List[Payment]): The given payments. change (Optional[float]): The change returned. payout (Optional[float]): The payout amount. loyalty (Optional[LoyaltyData]): Loyalty program data for the receipt. tax_details (TaxDetails): The tax details.\n\n\n\n\n\nName\nDescription\n\n\n\n\nto_dict\nConverts the Receipt instance to a dictionary.\n\n\n\n\n\nReceipt.to_dict()\nConverts the Receipt instance to a dictionary.\nReturns: dict: A dictionary representation of the Receipt instance.",
-    "crumbs": [
-      "API Reference",
-      "Data Classes",
-      "Receipt"
-    ]
-  },
-  {
-    "objectID": "reference/Receipt.html#methods",
-    "href": "reference/Receipt.html#methods",
-    "title": "Receipt",
-    "section": "",
-    "text": "Name\nDescription\n\n\n\n\nto_dict\nConverts the Receipt instance to a dictionary.\n\n\n\n\n\nReceipt.to_dict()\nConverts the Receipt instance to a dictionary.\nReturns: dict: A dictionary representation of the Receipt instance.",
-    "crumbs": [
-      "API Reference",
-      "Data Classes",
-      "Receipt"
-    ]
+    "objectID": "cli.html#keep-the-page-in-sync",
+    "href": "cli.html#keep-the-page-in-sync",
+    "title": "Command Line Reference",
+    "section": "Keep the page in sync",
+    "text": "Keep the page in sync\nThe Arguments section above automatically includes the latest rewe-ebon-parser --help output via _cli-help.md. Continue editing the narrative sections and examples by hand so they stay friendly while the reference stays accurate."
   },
   {
     "objectID": "CHANGELOG.html",
@@ -251,72 +283,39 @@
     "text": "Initial release of the rewe-ebon-parser package."
   },
   {
-    "objectID": "reference/REWEBonusDetails.html",
-    "href": "reference/REWEBonusDetails.html",
-    "title": "REWEBonusDetails",
+    "objectID": "reference/parse_ebon.html",
+    "href": "reference/parse_ebon.html",
+    "title": "parse_ebon",
     "section": "",
-    "text": "REWEBonusDetails\nREWEBonusDetails(earned_credit, used_credit, new_total_credit, used_coupons)\nHolds REWE Bonus loyalty data for a receipt.",
+    "text": "parse_ebon\nparse_ebon(data_buffer)\nParse receipt data from a PDF data buffer.\nArgs: data_buffer (bytes): The PDF data buffer.\nReturns: dict: The parsed receipt data.",
+    "crumbs": [
+      "API Reference",
+      "Core Functions",
+      "parse_ebon"
+    ]
+  },
+  {
+    "objectID": "reference/TaxDetails.html",
+    "href": "reference/TaxDetails.html",
+    "title": "TaxDetails",
+    "section": "",
+    "text": "TaxDetails(total, A=None, B=None, C=None)\nRepresents tax details for a receipt.\nAttributes: total (TaxDetailsEntry): The total tax details entry. A (Optional[TaxDetailsEntry]): The tax details entry for category A. B (Optional[TaxDetailsEntry]): The tax details entry for category B. C (Optional[TaxDetailsEntry]): The tax details entry for category C.\n\n\n\n\n\nName\nDescription\n\n\n\n\nto_dict\nConverts the TaxDetails instance to a dictionary.\n\n\n\n\n\nTaxDetails.to_dict()\nConverts the TaxDetails instance to a dictionary.\nReturns: dict: A dictionary representation of the TaxDetails instance.",
     "crumbs": [
       "API Reference",
       "Data Classes",
-      "REWEBonusDetails"
+      "TaxDetails"
     ]
   },
   {
-    "objectID": "reference/ReceiptItem.html",
-    "href": "reference/ReceiptItem.html",
-    "title": "ReceiptItem",
+    "objectID": "reference/TaxDetails.html#methods",
+    "href": "reference/TaxDetails.html#methods",
+    "title": "TaxDetails",
     "section": "",
-    "text": "ReceiptItem(\n    tax_category,\n    name,\n    sub_total,\n    amount,\n    unit=None,\n    price_per_unit=None,\n    loyalty_program_qualified=None,\n)\nRepresents an item in a receipt.\nAttributes: tax_category (str): The tax category of the item. name (str): The name of the item. sub_total (float): The subtotal of the item. loyalty_program_qualified (Optional[str]): Name of the qualifying loyalty program if applicable. amount (float): The amount of the item. unit (Optional[str]): The unit of the item. price_per_unit (Optional[float]): The price per unit of the item.\n\n\n\n\n\nName\nDescription\n\n\n\n\nto_dict\nConverts the ReceiptItem instance to a dictionary.\n\n\n\n\n\nReceiptItem.to_dict()\nConverts the ReceiptItem instance to a dictionary.\nReturns: dict: A dictionary representation of the ReceiptItem instance.",
+    "text": "Name\nDescription\n\n\n\n\nto_dict\nConverts the TaxDetails instance to a dictionary.\n\n\n\n\n\nTaxDetails.to_dict()\nConverts the TaxDetails instance to a dictionary.\nReturns: dict: A dictionary representation of the TaxDetails instance.",
     "crumbs": [
       "API Reference",
       "Data Classes",
-      "ReceiptItem"
-    ]
-  },
-  {
-    "objectID": "reference/ReceiptItem.html#methods",
-    "href": "reference/ReceiptItem.html#methods",
-    "title": "ReceiptItem",
-    "section": "",
-    "text": "Name\nDescription\n\n\n\n\nto_dict\nConverts the ReceiptItem instance to a dictionary.\n\n\n\n\n\nReceiptItem.to_dict()\nConverts the ReceiptItem instance to a dictionary.\nReturns: dict: A dictionary representation of the ReceiptItem instance.",
-    "crumbs": [
-      "API Reference",
-      "Data Classes",
-      "ReceiptItem"
-    ]
-  },
-  {
-    "objectID": "reference/index.html",
-    "href": "reference/index.html",
-    "title": "Function reference",
-    "section": "",
-    "text": "Parse REWE eBons from PDF files or raw text.\n\n\n\nparse_ebon\nParse receipt data from a PDF data buffer.\n\n\nparse_pdf_ebon\nParse receipt data from a PDF file.\n\n\n\n\n\n\nObjects representing the structure of a parsed receipt.\n\n\n\nReceipt\nRepresents a receipt.\n\n\nReceiptItem\nRepresents an item in a receipt.\n\n\nLoyaltyData\nGeneric container describing which loyalty program is associated with the receipt.\n\n\nMarketAddress\nRepresents a market address.\n\n\nPayment\nRepresents a payment in a receipt.\n\n\nTaxDetails\nRepresents tax details for a receipt.\n\n\nPaybackDetails\nRepresents payback-specific loyalty details for a receipt.\n\n\nREWEBonusDetails\nHolds REWE Bonus loyalty data for a receipt.",
-    "crumbs": [
-      "API Reference",
-      "Function reference"
-    ]
-  },
-  {
-    "objectID": "reference/index.html#core-functions",
-    "href": "reference/index.html#core-functions",
-    "title": "Function reference",
-    "section": "",
-    "text": "Parse REWE eBons from PDF files or raw text.\n\n\n\nparse_ebon\nParse receipt data from a PDF data buffer.\n\n\nparse_pdf_ebon\nParse receipt data from a PDF file.",
-    "crumbs": [
-      "API Reference",
-      "Function reference"
-    ]
-  },
-  {
-    "objectID": "reference/index.html#data-classes",
-    "href": "reference/index.html#data-classes",
-    "title": "Function reference",
-    "section": "",
-    "text": "Objects representing the structure of a parsed receipt.\n\n\n\nReceipt\nRepresents a receipt.\n\n\nReceiptItem\nRepresents an item in a receipt.\n\n\nLoyaltyData\nGeneric container describing which loyalty program is associated with the receipt.\n\n\nMarketAddress\nRepresents a market address.\n\n\nPayment\nRepresents a payment in a receipt.\n\n\nTaxDetails\nRepresents tax details for a receipt.\n\n\nPaybackDetails\nRepresents payback-specific loyalty details for a receipt.\n\n\nREWEBonusDetails\nHolds REWE Bonus loyalty data for a receipt.",
-    "crumbs": [
-      "API Reference",
-      "Function reference"
+      "TaxDetails"
     ]
   },
   {
@@ -344,50 +343,51 @@
     ]
   },
   {
-    "objectID": "reference/parse_pdf_ebon.html",
-    "href": "reference/parse_pdf_ebon.html",
-    "title": "parse_pdf_ebon",
+    "objectID": "reference/ReceiptItem.html",
+    "href": "reference/ReceiptItem.html",
+    "title": "ReceiptItem",
     "section": "",
-    "text": "parse_pdf_ebon\nparse_pdf_ebon(pdf_path)\nParse receipt data from a PDF file.\nArgs: pdf_path (str): Path to the input PDF file.\nReturns: dict: The parsed receipt data.",
+    "text": "ReceiptItem(\n    tax_category,\n    name,\n    sub_total,\n    amount,\n    unit=None,\n    price_per_unit=None,\n    loyalty_program_qualified=None,\n)\nRepresents an item in a receipt.\nAttributes: tax_category (str): The tax category of the item. name (str): The name of the item. sub_total (float): The subtotal of the item. loyalty_program_qualified (Optional[str]): Name of the qualifying loyalty program if applicable. amount (float): The amount of the item. unit (Optional[str]): The unit of the item. price_per_unit (Optional[float]): The price per unit of the item.\n\n\n\n\n\nName\nDescription\n\n\n\n\nto_dict\nConverts the ReceiptItem instance to a dictionary.\n\n\n\n\n\nReceiptItem.to_dict()\nConverts the ReceiptItem instance to a dictionary.\nReturns: dict: A dictionary representation of the ReceiptItem instance.",
     "crumbs": [
       "API Reference",
-      "Core Functions",
-      "parse_pdf_ebon"
+      "Data Classes",
+      "ReceiptItem"
     ]
   },
   {
-    "objectID": "cli.html",
-    "href": "cli.html",
-    "title": "Command Line Reference",
+    "objectID": "reference/ReceiptItem.html#methods",
+    "href": "reference/ReceiptItem.html#methods",
+    "title": "ReceiptItem",
     "section": "",
-    "text": "The rewe-ebon-parser CLI is the primary way to turn REWE eBons into JSON or CSV. This page groups the important flags and workflows in one place so you do not have to dig into the API reference."
+    "text": "Name\nDescription\n\n\n\n\nto_dict\nConverts the ReceiptItem instance to a dictionary.\n\n\n\n\n\nReceiptItem.to_dict()\nConverts the ReceiptItem instance to a dictionary.\nReturns: dict: A dictionary representation of the ReceiptItem instance.",
+    "crumbs": [
+      "API Reference",
+      "Data Classes",
+      "ReceiptItem"
+    ]
   },
   {
-    "objectID": "cli.html#basic-usage",
-    "href": "cli.html#basic-usage",
-    "title": "Command Line Reference",
-    "section": "Basic usage",
-    "text": "Basic usage\nrewe-ebon-parser [--file | --folder] &lt;input_path&gt; [output_path] [OPTIONS]\n\nWhen no mode flag is given the tool auto-detects whether input_path is a single file or a directory.\noutput_path is optional; defaults depend on the mode (JSON next to the PDF, rewe_json_out/, etc.).\nUse --help at any time to print the latest usage text."
+    "objectID": "reference/Receipt.html",
+    "href": "reference/Receipt.html",
+    "title": "Receipt",
+    "section": "",
+    "text": "Receipt(\n    date,\n    market,\n    market_address,\n    cashier,\n    checkout,\n    vatin,\n    items,\n    total,\n    given,\n    change,\n    payout,\n    loyalty,\n    tax_details,\n    donation=None,\n)\nRepresents a receipt.\nAttributes: date (datetime): The date of the receipt. market (str): The market of the receipt. market_address (Optional[MarketAddress]): The market address. cashier (str): The cashier of the receipt. checkout (str): The checkout number. vatin (str): The VAT identification number. items (List[ReceiptItem]): The items in the receipt. total (float): The total amount paid, including any optional donation. donation (Optional[float]): Optional ‘Stimmt so!’ donation, not part of items. given (List[Payment]): The given payments. change (Optional[float]): The change returned. payout (Optional[float]): The payout amount. loyalty (Optional[LoyaltyData]): Loyalty program data for the receipt. tax_details (TaxDetails): The tax details.\n\n\n\n\n\nName\nDescription\n\n\n\n\nto_dict\nConverts the Receipt instance to a dictionary.\n\n\n\n\n\nReceipt.to_dict()\nConverts the Receipt instance to a dictionary.\nReturns: dict: A dictionary representation of the Receipt instance.",
+    "crumbs": [
+      "API Reference",
+      "Data Classes",
+      "Receipt"
+    ]
   },
   {
-    "objectID": "cli.html#arguments",
-    "href": "cli.html#arguments",
-    "title": "Command Line Reference",
-    "section": "Arguments",
-    "text": "Arguments\nThe section below is automatically generated from the rewe-ebon-parser --help command to ensure it is always in sync with the latest version.\nusage: rewe-ebon-parser [-h] [--file] [--folder] [--nthreads NTHREADS]\n                        [--txt-dump] [--preserve-privacy] [--rawtext-file]\n                        [--rawtext-stdout] [--csv-table] [--version]\n                        [input_path] [output_path]\n\nParse REWE eBons from PDF to JSON or CSV table.\n\npositional arguments:\n  input_path           Path to input PDF file or folder containing PDF files.\n  output_path          Path to output JSON/CSV file or folder for JSON files.\n\noptions:\n  -h, --help           show this help message and exit\n  --file               Specify if the input and output paths are files.\n  --folder             Specify if the input and output paths are folders.\n  --nthreads NTHREADS  Number of concurrent threads to use for processing\n                       files. Defaults to maximum available CPU cores.\n  --txt-dump           Output raw text extracted from the PDF files to .txt\n                       files instead of JSON.\n  --preserve-privacy   Anonymize sensitive data in JSON or text dump outputs.\n  --rawtext-file       Output raw text extracted from the PDF files to .txt\n                       files.\n  --rawtext-stdout     Print raw text extracted from the PDF files to the\n                       console.\n  --csv-table          Output all items from all parsed receipts into a single\n                       CSV table.\n  --version            Show the version number and exit."
-  },
-  {
-    "objectID": "cli.html#common-workflows",
-    "href": "cli.html#common-workflows",
-    "title": "Command Line Reference",
-    "section": "Common workflows",
-    "text": "Common workflows\n\nConvert a single PDF to JSON or CSV\n# Auto-detect mode; writes JSON next to the input\nrewe-ebon-parser examples/eBons/1.pdf\n\n# Force CSV output for a single file\nrewe-ebon-parser --file examples/eBons/1.pdf --csv-table\n\n\nConvert a directory of PDFs\n# Auto-detect folder and store JSONs in rewe_json_out\nrewe-ebon-parser examples/eBons/\n\n# Write a consolidated CSV file\nrewe-ebon-parser --folder examples/eBons/ --csv-table examples/all-items.csv\n\n\nProduce privacy-safe text dumps\n# Single file\nrewe-ebon-parser --txt-dump --preserve-privacy examples/eBons/1.pdf\n\n# Folder\nrewe-ebon-parser --txt-dump --folder examples/eBons/ receipts_txt --preserve-privacy"
-  },
-  {
-    "objectID": "cli.html#keep-the-page-in-sync",
-    "href": "cli.html#keep-the-page-in-sync",
-    "title": "Command Line Reference",
-    "section": "Keep the page in sync",
-    "text": "Keep the page in sync\nThe Arguments section above automatically includes the latest rewe-ebon-parser --help output via _cli-help.md. Continue editing the narrative sections and examples by hand so they stay friendly while the reference stays accurate."
+    "objectID": "reference/Receipt.html#methods",
+    "href": "reference/Receipt.html#methods",
+    "title": "Receipt",
+    "section": "",
+    "text": "Name\nDescription\n\n\n\n\nto_dict\nConverts the Receipt instance to a dictionary.\n\n\n\n\n\nReceipt.to_dict()\nConverts the Receipt instance to a dictionary.\nReturns: dict: A dictionary representation of the Receipt instance.",
+    "crumbs": [
+      "API Reference",
+      "Data Classes",
+      "Receipt"
+    ]
   }
 ]
