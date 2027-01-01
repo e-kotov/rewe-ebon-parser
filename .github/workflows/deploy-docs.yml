@@ -27,7 +27,7 @@ jobs:
 
       # This action installs the Quarto CLI
       - name: Set up Quarto
-        uses: quarto-dev/quarto-actions/setup@v2
+        uses: quarto-dev/quarto-actions/setup@8a96df13519ee81fd526f2dfca5962811136661b # v2.2.0
 
       - name: Install Python dependencies
         run: |
@@ -50,7 +50,7 @@ jobs:
       # Step to deploy to GitHub Pages on a push to main
       - name: Deploy to GitHub Pages
         if: github.event_name == 'push'
-        uses: peaceiris/actions-gh-pages@v4
+        uses: peaceiris/actions-gh-pages@84c30a85c19949d7eee79c4ff27748b70285e453 # v4.1.0
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           # The directory where the final website is built
